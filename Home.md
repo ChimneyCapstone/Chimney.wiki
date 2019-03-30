@@ -1,6 +1,5 @@
 # Welcome to the Chimney wiki!
 ## Cautions
 - When you change the branch, you should type 
-`pod deintegrate 
-pod install` 
-on chimney folder.
+`pod deintegrate` and `pod install` 
+on your Terminal.
